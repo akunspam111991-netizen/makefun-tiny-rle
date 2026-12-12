@@ -1,1 +1,0 @@
-import fs from'fs';for(let f of fs.readdirSync('/input'))if(f.endsWith('.in')){let l=fs.readFileSync('/input/'+f,'utf8').trim().split(/\s+/).slice(1);fs.mkdirSync('/output',{recursive:true});fs.writeFileSync('/output/'+f.slice(0,-3)+'.out',l.map(s=>s.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n')+'\n')}
